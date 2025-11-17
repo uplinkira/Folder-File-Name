@@ -1,0 +1,8 @@
+# Python dependencies for folder-file-name-tool
+
+# Required for delete_folder_cn.py (Word document processing)
+pywin32>=306
+
+# Note: Most other scripts use only Python standard library
+# and don't require additional dependencies
+
